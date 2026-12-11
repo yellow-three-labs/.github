@@ -1,0 +1,35 @@
+name: Hata bildirimi
+description: Bir şey beklendiği gibi çalışmıyor
+labels: [bug]
+body:
+  - type: textarea
+    id: ne-oldu
+    attributes:
+      label: Ne oldu?
+      description: Ne bekliyordun, bunun yerine ne oldu?
+    validations:
+      required: true
+  - type: textarea
+    id: adimlar
+    attributes:
+      label: Tekrar etme adımları
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: Uygulama sürümü
+      placeholder: ör. 1.2.0
+  - type: input
+    id: ortam
+    attributes:
+      label: Cihaz / işletim sistemi / tarayıcı
+      placeholder: ör. Windows 11, Android 16, Chrome 155
+  - type: textarea
+    id: kayit
+    attributes:
+      label: Hata çıktısı veya ekran görüntüsü
+      description: Paylaşmadan önce kişisel bilgileri ve token'ları sil.
